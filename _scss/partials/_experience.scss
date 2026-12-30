@@ -11,6 +11,16 @@
         display: block;
       }
     }
+    &__points {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      list-style: disc;
+      li {
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+        line-height: 1.4;
+      }
+    }
     &__company {
       font-weight: 700;
     }

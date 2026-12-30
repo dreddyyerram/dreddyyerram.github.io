@@ -24,7 +24,7 @@
 - name: Electoral Roll Data Parser
   url: https://colab.research.google.com/drive/1AxbPAVHGDad-d6QXA19p24KM7WA5vu40?usp=sharing
   code: https://colab.research.google.com/drive/1AxbPAVHGDad-d6QXA19p24KM7WA5vu40?usp=sharing
-  description: Voter data extraction and management from Electoral Roll images using OpenCV, Tesseract and GCP.
+  description: Voter data extraction and management from Electoral Roll images using OpenCV, Tesseract and AWS SQS.
   used:
     - thing: Computer Vision
     - thing: Python
@@ -43,7 +43,7 @@
 - name: Bird Audio Classification
   url: https://github.com/dreddyyerram/birdclassification
   code: https://github.com/dreddyyerram/birdclassification
-  description: A Classifier which listens to bird audio, extracts the MFCC features from it and uses them as features to detect the bird using Machine learning modelA Classifier which listens to bird audio, extracts the MFCC features from it and uses them as features to detect the bird using Machine learning model
+  description: A classifier that listens to bird audio, extracts its MFCC features and uses a machine learning model to identify the bird
   used:
     - thing: Python
     - thing: Machine Learning
@@ -53,7 +53,7 @@
 - name: Aavishkar
   url: https://aavishkar-2020.web.app/
   code: https://github.com/dreddyyerram/aavishkar
-  description: An event management website created to manage and track the particpant and events
+  description: An event management website created to manage and track the participants and events
   used:
     - thing: Python
     - thing: Firebase
