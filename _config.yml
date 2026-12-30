@@ -2,12 +2,12 @@
 name: Dharanidhar Reddy Yerram
 title: Dharanidhar | Software Engineer
 description: Software Development Engineer at Amazon building reliable distributed systems and cloud infrastructure.
-url: https://dreddyyerram.github.io/
+url: https://dreddyyerram.com
 baseurl: ''
 email: yerramdharanidhar@gmail.com
-cover: https://dreddyyerram.github.io/img/og.png
-logo: https://dreddyyerram.github.io/img/emojis/technologist.png
-resume: https://dreddyyerram.github.io/resume.pdf
+cover: /img/og.png
+logo: /img/emojis/technologist.png
+resume: /resume.pdf
 social:
   - title: email
     url: mailto:yerramdharanidhar@gmail.com
