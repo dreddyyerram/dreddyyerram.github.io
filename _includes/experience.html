@@ -11,6 +11,13 @@
           <div class="job__time">{{job.time}}</div>
         </div>
         <div class="job__position">{{job.position}}</div>
+        {% if job.points %}
+        <ul class="job__points">
+          {% for point in job.points %}
+          <li>{{point}}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
       </div>
       {% endfor %}
     </div>

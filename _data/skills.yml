@@ -1,36 +1,37 @@
 languages:
-  - item: Python
   - item: Java
+  - item: Python
+  - item: TypeScript
+  - item: JavaScript
   - item: SQL
-  - item: Shell
-  - item: JS (Basics)
-  - item: TS (Basics)
-  - item: R (Basics)
-  - item: Golang (Basics)
+  - item: Go
+  - item: Swift
+  - item: Bash
 
 frameworks:
-  - item: Django
-  - item: Swift IOS
+  - item: Spring Boot
   - item: Angular
   - item: React
+  - item: Next.js
+  - item: Node.js
+  - item: Django
   - item: Flask
-  - item: Spring
 
 tools:
-  - item: Bash
-  - item: Git & Github
-  - item: Chrome DevTools
-  - item: Postman
+  - item: Git
+  - item: Docker
+  - item: Kubernetes
   - item: Jenkins
-  - item: Jira
-  - item: OpenCV
   - item: Ansible
+  - item: Playwright
+  - item: OpenCV
 
 technologies:
-  - item: Kubernetes
-  - item: Docker
   - item: AWS
-  - item: VMware ESXI
+  - item: Google Cloud
+  - item: CI/CD
+  - item: Distributed Systems
+  - item: Microservices
+  - item: Observability
   - item: VMware NSX-T
-  - item: Deep Learning
-  - item: Machine Learning
+  - item: VMware ESXi
